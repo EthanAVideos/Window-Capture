@@ -10,10 +10,10 @@ PDF's on the other hand work and you can search words from the exported window, 
 
 
 **Permission Issues**
-1. This application is not verified by a apple developer account, you may need need to give the application permission to run, apple may block it.
+1. This application is not verified by a apple developer account, you may need to give the application permission to run, apple may block it.
 2. This application requires several permissions to work normally and can be set before hand in Privacy & Security > Screen & System Audio Recording, and
 Privacy & Security > Device Control and Data Access.
-3. These permission will be asked once the application is ran if not set before hand. If step 3 applies you will need to restart (Close & Reopen) the application
+3. These permissions will be asked once the application is ran if not set before hand. If step 3 applies you will need to restart (Close & Reopen) the application
 before the permissions take affect and the application works.
 
 
